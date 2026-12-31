@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- GitHub Pages no permite configurar headers HTTP personalizados. Esta
+         CSP equivalente se aplica desde el documento; consulta SECURITY.md. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'sha256-KEHJhQ4xzRixmYY/+svSrMQ98Xo2P3Ek1VMG/cBLboE='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://img.youtube.com https://images.nexusmods.com https://staticdelivery.nexusmods.com https://img.itch.zone; media-src 'self'; connect-src 'self' https://discord.gg https://discord.com https://*.discord.com https://feed-and-grow-refished.fandom.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-site="name">Jimmy - Portfolio</title>
+    <meta
+      name="description"
+      data-site="description"
+      content="Portfolio of Jimmy (jimmyy-67): Unity and Godot games, Subnautica mods and community projects, including Refished, Tree?, CalculatorGD and AquaRings."
+    />
+    <link
+      rel="canonical"
+      data-site="url"
+      data-site-attr="href"
+      href="https://jimmyy-67.github.io/"
+    />
+    <!-- Open Graph / Twitter: las URLs absolutas son obligatorias (los
+         crawlers no resuelven rutas relativas). La imagen compartida es
+         img/portfolio/MainMenu.webp: 1920x1032 px reales, por encima del
+         mínimo recomendado de 1200x630, y con respaldo PNG para los
+         scrapers que todavía no entienden WebP. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" data-site="name" content="Jimmy - Portfolio" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" data-site="name" content="Jimmy - Portfolio" />
+    <meta
+      property="og:description"
+      data-site="tagline"
+      content="Game developer and Subnautica modder. Unity and Godot projects, Refished, Tree?, CalculatorGD and AquaRings."
+    />
+    <meta property="og:url" data-site="url" content="https://jimmyy-67.github.io/" />
+    <meta property="og:image" content="https://jimmyy-67.github.io/img/portfolio/MainMenu.webp" />
+    <meta
+      property="og:image:secure_url"
+      content="https://jimmyy-67.github.io/img/portfolio/MainMenu.webp"
+    />
+    <meta property="og:image:type" content="image/webp" />
+    <meta property="og:image:width" content="1920" />
+    <meta property="og:image:height" content="1032" />
+    <meta
+      property="og:image:alt"
+      content="Refished main menu in the Unity editor: the crab logo and REFISHED title beside the Singleplayer, Multiplayer, Settings and Achievements options, next to a hand-drawn panel announcing the 0.15.4 Major Overhaul update."
+    />
+    <meta property="og:image" content="https://jimmyy-67.github.io/img/portfolio/MainMenu.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1920" />
+    <meta property="og:image:height" content="1032" />
+    <meta
+      property="og:image:alt"
+      content="Refished main menu in the Unity editor: the crab logo and REFISHED title beside the Singleplayer, Multiplayer, Settings and Achievements options, next to a hand-drawn panel announcing the 0.15.4 Major Overhaul update."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" data-site="name" content="Jimmy - Portfolio" />
+    <meta
+      name="twitter:description"
+      data-site="tagline"
+      content="Game developer and Subnautica modder. Unity and Godot projects, Refished, Tree?, CalculatorGD and AquaRings."
+    />
+    <meta name="twitter:image" content="https://jimmyy-67.github.io/img/portfolio/MainMenu.webp" />
+    <meta
+      name="twitter:image:alt"
+      content="Refished main menu in the Unity editor: the crab logo and REFISHED title beside the Singleplayer, Multiplayer, Settings and Achievements options, next to a hand-drawn panel announcing the 0.15.4 Major Overhaul update."
+    />
+    <!-- Datos estructurados en un único bloque @graph (WebSite + Person +
+         CreativeWork). Un solo <script> mantiene un único hash sha256 en la
+         CSP: si editas este JSON, recalcula el hash (npm run check-links)
+         y actualízalo también en SECURITY.md. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://jimmyy-67.github.io/#website",
+            "name": "Jimmy - Portfolio",
+            "alternateName": "jimmyy-67 Portfolio",
+            "description": "Portfolio of Jimmy (jimmyy-67): Unity and Godot games, Subnautica mods and community projects, including Refished, Tree?, CalculatorGD and AquaRings.",
+            "url": "https://jimmyy-67.github.io/",
+            "inLanguage": "en",
+            "image": "https://jimmyy-67.github.io/img/portfolio/MainMenu.webp",
+            "publisher": { "@id": "https://jimmyy-67.github.io/#person" },
+            "about": { "@id": "https://jimmyy-67.github.io/#person" }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://jimmyy-67.github.io/#person",
+            "name": "Jimmy",
+            "alternateName": "jimmyy-67",
+            "description": "Indie game developer working with Unity / C# and Godot / GDScript, and the Subnautica modder known as qopp on Nexus Mods.",
+            "url": "https://jimmyy-67.github.io/",
+            "image": "https://jimmyy-67.github.io/img/portfolio/jimmy.svg",
+            "sameAs": [
+              "https://github.com/jimmyy-67",
+              "https://www.nexusmods.com/profile/qopp/mods",
+              "https://j1mmyy.itch.io/",
+              "https://feed-and-grow-refished.fandom.com/wiki/Main_Page"
+            ],
+            "jobTitle": "Indie Game Developer",
+            "knowsLanguage": ["es", "en"],
+            "knowsAbout": [
+              "Unity",
+              "C#",
+              "Godot",
+              "GDScript",
+              "Game Development",
+              "Subnautica Modding",
+              "BepInEx"
+            ]
+          },
+          {
+            "@type": "CreativeWork",
+            "@id": "https://jimmyy-67.github.io/#refished",
+            "name": "Refished",
+            "description": "Free unofficial fan remake of FAG:F, developed solo in Unity 6. Update timing depends on update size.",
+            "url": "https://j1mmyy.itch.io/refished",
+            "inLanguage": "en",
+            "genre": "Video game",
+            "image": "https://jimmyy-67.github.io/img/portfolio/baby-turtle.webp",
+            "creator": { "@id": "https://jimmyy-67.github.io/#person" },
+            "isPartOf": { "@id": "https://jimmyy-67.github.io/#website" }
+          }
+        ]
+      }
+    </script>
+    <link rel="icon" href="img/fav.ico" type="image/x-icon" />
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="fonts/geom/Geom-VariableFont_wght.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
+    <link rel="stylesheet" href="styles.css?v=14" />
+  </head>
+  <body class="no-js">
+    <header>
+      <a href="#portfolio" class="logo"
+        ><img
+          src="img/portfolio/jimmy.svg"
+          width="540"
+          height="299"
+          alt=""
+          class="logo-img"
+        />JIMMY<span>.</span></a
+      >
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Main menu"
+        aria-expanded="false"
+        aria-controls="nav"
+      >
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+      <nav id="nav">
+        <a href="#portfolio" data-view="portfolio">Portfolio</a>
+        <a href="#projects" data-view="projects">Projects</a>
+        <a href="#mods" data-view="mods">Mods</a>
+        <a href="#about" data-view="about">About</a>
+        <a href="#contact" data-view="contact">Contact</a>
+      </nav>
+      <button id="back-top" aria-label="Back to top">
+        <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+          <path
+            d="M8 3.5 L2.5 9 L3.8 10.3 L8 6.1 L12.2 10.3 L13.5 9 L8 3.5 Z"
+            fill="currentColor"
+          />
+        </svg>
+      </button>
+    </header>
+
+    <noscript>
+      <div class="no-script-notice" role="status">
+        <p>
+          <strong>JavaScript is disabled.</strong> This static version keeps the main work,
+          projects, mods and contact links available.
+        </p>
+        <nav aria-label="Static section navigation">
+          <a href="#view-portfolio">Portfolio</a>
+          <a href="#view-projects">Projects</a>
+          <a href="#view-mods">Mods</a>
+          <a href="#view-about">About</a>
+          <a href="#view-contact">Contact</a>
+        </nav>
+      </div>
+    </noscript>
+
+    <main>
+      <section class="view" id="view-portfolio">
+        <div class="intro">
+          <div class="intro-copy">
+            <p class="intro-role">Indie game developer / Subnautica modder</p>
+            <h1>I make games about the sea on my own and share them with players.</h1>
+            <p class="intro-lead">
+              I'm <strong>Jimmy</strong> (jimmyy-67). I build <strong>Refished</strong> in Unity,
+              make small Godot experiments, and maintain two Subnautica mods for the community.
+            </p>
+          </div>
+          <figure class="intro-figure">
+            <img
+              class="intro-shot"
+              src="img/portfolio/baby-turtle.webp"
+              width="1983"
+              height="793"
+              alt="A group of baby sea turtles swimming over a sunlit orange sand slope in Refished."
+            />
+            <figcaption>Baby sea turtles in Refished, Survival mode.</figcaption>
+          </figure>
+        </div>
+        <div class="section-header">
+          <p class="tag">Portfolio</p>
+          <h2>My work<br />in visuals.</h2>
+          <p class="section-lead">
+            Screenshots and video clips from Refished, Godot experiments and other game work: menus,
+            systems and prototypes.
+          </p>
+        </div>
+        <div class="gallery-tabs" role="tablist" aria-label="Gallery categories">
+          <button
+            class="gallery-tab active"
+            id="gallery-tab-unity"
+            type="button"
+            role="tab"
+            aria-selected="true"
+            aria-controls="gallery-unity"
+            tabindex="0"
+            data-tab="unity"
+          >
+            <span class="tab-glyph glyph-unity" aria-hidden="true"></span>
+            <span class="tab-label">Unity</span>
+            <span class="tab-count"></span>
+          </button>
+          <button
+            class="gallery-tab"
+            id="gallery-tab-godot"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            aria-controls="gallery-godot"
+            tabindex="-1"
+            data-tab="godot"
+          >
+            <span class="tab-glyph glyph-godot" aria-hidden="true"></span>
+            <span class="tab-label">Godot</span>
+            <span class="tab-count"></span>
+          </button>
+          <button
+            class="gallery-tab"
+            id="gallery-tab-environments"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            aria-controls="gallery-environments"
+            tabindex="-1"
+            data-tab="environments"
+          >
+            <span class="tab-glyph glyph-environments" aria-hidden="true"></span>
+            <span class="tab-label">Environments</span>
+            <span class="tab-count"></span>
+          </button>
+        </div>
+        <div
+          class="gallery-content"
+          id="gallery-unity"
+          role="tabpanel"
+          aria-labelledby="gallery-tab-unity"
+        >
+          <div class="card-grid" id="grid-unity">
+            <article class="card static-fallback">
+              <img
+                class="card-thumb"
+                src="img/portfolio/MainMenu.webp"
+                alt="Refished main menu"
+                loading="lazy"
+              />
+              <div class="card-body">
+                <h3 class="card-title">Main Menu</h3>
+                <p class="card-desc">Refished main menu</p>
+              </div>
+            </article>
+            <article class="card static-fallback">
+              <img
+                class="card-thumb"
+                src="img/portfolio/CoralMakoBaby.webp"
+                alt="Baby mako shark in Survival mode"
+                loading="lazy"
+              />
+              <div class="card-body">
+                <h3 class="card-title">Baby Mako</h3>
+                <p class="card-desc">A newborn mako shark in Survival mode</p>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div
+          class="gallery-content"
+          id="gallery-godot"
+          role="tabpanel"
+          aria-labelledby="gallery-tab-godot"
+          hidden
+        >
+          <div class="card-grid" id="grid-godot">
+            <article class="card static-fallback">
+              <img
+                class="card-thumb"
+                src="img/tree-variant.png"
+                alt="Procedural Tree? in its Sway wind variant"
+                loading="lazy"
+              />
+              <div class="card-body">
+                <h3 class="card-title">Tree? · Sway</h3>
+                <p class="card-desc">
+                  A procedural pine tree moving through the Sway wind variant in Godot 4.7.
+                </p>
+              </div>
+            </article>
+            <article class="card static-fallback">
+              <img
+                class="card-thumb"
+                src="img/aquarings-main.png"
+                alt="AquaRings main tank"
+                loading="lazy"
+              />
+              <div class="card-body">
+                <h3 class="card-title">AquaRings · Main Tank</h3>
+                <p class="card-desc">
+                  A Godot water basketball toy with floating mini basketballs.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div
+          class="gallery-content"
+          id="gallery-environments"
+          role="tabpanel"
+          aria-labelledby="gallery-tab-environments"
+          hidden
+        >
+          <div class="card-grid" id="grid-environments">
+            <article class="card static-fallback">
+              <video class="card-thumb" controls preload="metadata">
+                <source src="videos/RiverShowcase.mp4" type="video/mp4" />
+                Your browser cannot play this video.
+              </video>
+              <div class="card-body">
+                <h3 class="card-title">River Map Showcase</h3>
+                <p class="card-desc">A 15-second look at the River Map.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="view" id="view-projects">
+        <div class="section-header">
+          <p class="tag">Projects</p>
+          <h2>What I've<br />built.</h2>
+          <p class="section-lead">
+            A fan remake in Unity, small Godot experiments, and the community spaces around them.
+          </p>
+        </div>
+        <div class="projects-browser">
+          <div class="static-fallback nojs-project-list">
+            <article class="nojs-project-item">
+              <h3>Refished</h3>
+              <p>Free unofficial fan remake of FAG:F, developed solo in Unity 6.</p>
+              <a href="https://j1mmyy.itch.io/refished" target="_blank" rel="noopener noreferrer"
+                >Play on itch.io</a
+              >
+            </article>
+            <article class="nojs-project-item">
+              <h3>Tree?</h3>
+              <p>A procedural pine tree and wind-animation experiment in Godot.</p>
+              <a href="https://github.com/jimmyy-67/Tree" target="_blank" rel="noopener noreferrer"
+                >View source on GitHub</a
+              >
+            </article>
+            <article class="nojs-project-item">
+              <h3>CalculatorGD</h3>
+              <p>A hand-drawn calculator with keyboard input and hidden jokes.</p>
+              <a
+                href="https://github.com/jimmyy-67/CalculatorGD"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View source on GitHub</a
+              >
+            </article>
+            <article class="nojs-project-item">
+              <h3>AquaRings</h3>
+              <p>A physics toy with water pumps and a basketball hoop.</p>
+              <a
+                href="https://github.com/jimmyy-67/AquaRings"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View source on GitHub</a
+              >
+            </article>
+            <article class="nojs-project-item">
+              <h3>Refished Wiki</h3>
+              <p>Community wiki documenting fish species, maps and mechanics.</p>
+              <a
+                href="https://feed-and-grow-refished.fandom.com/wiki/Main_Page"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Visit Fandom wiki</a
+              >
+            </article>
+            <article class="nojs-project-item">
+              <h3>Discord Server</h3>
+              <p>A community space for feedback, beta testing and development updates.</p>
+              <a href="https://discord.gg/MBr2QaUfBg" target="_blank" rel="noopener noreferrer"
+                >Join Discord</a
+              >
+            </article>
+          </div>
+          <div class="projects-rail-wrap">
+            <div
+              class="projects-rail"
+              id="projects-rail"
+              role="tablist"
+              aria-label="Project index"
+            ></div>
+          </div>
+          <div class="projects-stage" id="projects-stage"></div>
+        </div>
+      </section>
+      <section class="view" id="view-mods">
+        <div class="section-header">
+          <p class="tag">Mods</p>
+          <h2>Subnautica mods,<br />still maintained.</h2>
+        </div>
+        <div class="mods-profile" id="mods-profile" hidden></div>
+        <p
+          class="stats-status"
+          data-stats-status
+          data-state="loading"
+          role="status"
+          aria-live="polite"
+        >
+          <span class="stats-spinner" aria-hidden="true"></span>
+          <span data-stats-status-text data-site="labels.stats.status.loading"
+            >Refreshing Nexus Mods statistics…</span
+          >
+          <time data-stats-updated hidden></time>
+        </p>
+        <div class="card-grid" id="mods-grid">
+          <article class="card static-fallback">
+            <img
+              class="card-thumb"
+              src="img/mods/hoverfish-hats.webp"
+              alt="Hoverfish Hats mod banner"
+              loading="lazy"
+            />
+            <div class="card-body">
+              <p class="card-label">Mod · Subnautica</p>
+              <h3 class="card-title">Hoverfish Hats</h3>
+              <p class="card-desc">
+                Adds six customizable hats for the Hoverfish. I wrote it in C# with BepInEx and
+                Nautilus.
+              </p>
+              <p class="mod-statline">593 unique downloads (saved fallback)</p>
+              <a
+                class="card-link"
+                href="https://www.nexusmods.com/subnautica/mods/2972"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View on Nexus</a
+              >
+            </div>
+          </article>
+          <article class="card static-fallback">
+            <img
+              class="card-thumb"
+              src="img/mods/snhardcoreplus-v2.webp"
+              alt="SNHardcorePlus mod banner"
+              loading="lazy"
+            />
+            <div class="card-body">
+              <p class="card-label">Mod · Subnautica</p>
+              <h3 class="card-title">SNHardcorePlus - BepInEx Port</h3>
+              <p class="card-desc">
+                A maintained BepInEx and Nautilus port with around 30 settings for Survival and
+                Hardcore modes.
+              </p>
+              <p class="mod-statline">105 unique downloads (saved fallback)</p>
+              <a
+                class="card-link"
+                href="https://www.nexusmods.com/subnautica/mods/2980"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View on Nexus</a
+              >
+            </div>
+          </article>
+        </div>
+        <div class="mods-links">
+          <a
+            class="social-pill"
+            id="nexus-profile-link"
+            data-site="socials.nexusmods.url"
+            data-site-attr="href"
+            href="https://www.nexusmods.com/profile/qopp/mods"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="pill-glyph glyph-nexusmods" aria-hidden="true"></span>
+            All mods on Nexus Mods
+          </a>
+          <a
+            class="social-pill"
+            data-site="socials.github.url"
+            data-site-attr="href"
+            href="https://github.com/jimmyy-67"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="pill-glyph glyph-github" aria-hidden="true"></span>
+            Source on GitHub
+          </a>
+        </div>
+      </section>
+      <section class="view" id="view-about">
+        <div class="about-section">
+          <div class="section-header">
+            <p class="tag">About</p>
+            <h2>Indie dev &amp; Subnautica modder.</h2>
+          </div>
+
+          <div class="about-hero">
+            <figure class="about-portrait">
+              <img
+                src="img/portfolio/pulpo.svg"
+                width="1024"
+                height="1024"
+                alt="Jimmy's avatar: a blue octopus with big eyes above a pale figure silhouette."
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+            <div class="about-hero-copy">
+              <p class="about-lead">
+                I'm <strong>Jimmy</strong>, an indie game developer working with
+                <strong>Unity / C#</strong> and <strong>Godot / GDScript</strong>, and the modder
+                known as <strong>qopp</strong> on Nexus Mods.
+              </p>
+              <p class="about-bio">
+                My main project is <strong>Refished</strong>, a free unofficial fan remake of FAG:F,
+                the game that has inspired me since 2019. I also make small
+                <strong>Godot</strong> experiments and tools, and I maintain
+                <strong>Subnautica mods</strong> for the
+                <strong>BepInEx / Nautilus</strong> ecosystem: <strong>HoverFish Hats</strong>, a
+                cosmetic mod with six fully configurable hats, and <strong>SNHardcorePlus</strong>,
+                a BepInEx port that keeps qwiso's hardcore survival mod alive after QModManager.
+              </p>
+            </div>
+          </div>
+
+          <dl class="about-facts">
+            <div class="about-fact">
+              <dt>Now</dt>
+              <dd>
+                <p><strong>Refished</strong>: in development, a fan remake of FAG:F in Unity.</p>
+                <p>
+                  <strong>Godot projects</strong>: Tree?, CalculatorGD and AquaRings, experiments in
+                  procedural animation, UI and 2D physics.
+                </p>
+                <p>
+                  <strong>Subnautica mods</strong>: new content, configs and BepInEx ports on Nexus
+                  Mods.
+                </p>
+              </dd>
+            </div>
+            <div class="about-fact">
+              <dt>Work</dt>
+              <dd>
+                <p>
+                  In Unity I write gameplay mechanics, systems and game logic in C#; in Godot I
+                  build tools and experiments with GDScript. I also handle game design, BepInEx /
+                  Nautilus mods and QModManager ports, and Spanish / English localization.
+                </p>
+              </dd>
+            </div>
+            <div class="about-fact">
+              <dt>Tech Stack</dt>
+              <dd>
+                <ul class="about-stack" role="list">
+                  <li class="stack-item">Unity 3D</li>
+                  <li class="stack-item">C#</li>
+                  <li class="stack-item">Godot</li>
+                  <li class="stack-item">GDScript</li>
+                  <li class="stack-item">Git</li>
+                  <li class="stack-item">GitHub</li>
+                  <li class="stack-item">Game Design</li>
+                  <li class="stack-item">Fandom Wiki</li>
+                  <li class="stack-item">BepInEx</li>
+                  <li class="stack-item">Nautilus</li>
+                  <li class="stack-item">Subnautica Modding</li>
+                </ul>
+              </dd>
+            </div>
+            <div class="about-fact">
+              <dt>Nexus Mods</dt>
+              <dd>
+                <p>
+                  <strong><span id="about-dl">714</span> unique downloads</strong> across
+                  <strong><span id="about-mods">2</span> published Subnautica mods</strong>.
+                </p>
+                <p
+                  class="stats-status"
+                  data-stats-status
+                  data-state="loading"
+                  role="status"
+                  aria-live="polite"
+                >
+                  <span class="stats-spinner" aria-hidden="true"></span>
+                  <span data-stats-status-text data-site="labels.stats.status.loading"
+                    >Refreshing Nexus Mods statistics…</span
+                  >
+                  <time data-stats-updated hidden></time>
+                </p>
+              </dd>
+            </div>
+            <div class="about-fact">
+              <dt>Languages</dt>
+              <dd><strong>Spanish</strong> (native) · <strong>English</strong> (B2)</dd>
+            </div>
+            <div class="about-fact">
+              <dt>Availability</dt>
+              <dd>
+                Open to <strong>freelance</strong> work and <strong>collaborations</strong>.
+                <a class="card-link" href="#contact">Get in touch</a>
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+      <section class="view" id="view-contact">
+        <div class="contact">
+          <div class="contact-header">
+            <p class="tag">Contact</p>
+            <h2>Reach me on Discord.</h2>
+            <p class="contact-lead">
+              Copy my username for a direct message, or join the Discord server for development
+              updates, beta tests and mod feedback.
+            </p>
+          </div>
+          <div class="contact-handle">
+            <p class="contact-label">Discord</p>
+            <button
+              class="discord-copy"
+              id="discord-copy"
+              type="button"
+              data-site="contact.discordUsername"
+            >
+              jimy1_
+            </button>
+            <p class="contact-hint">Click or tap to copy my username.</p>
+            <p class="sr-only" id="discord-status" aria-live="polite"></p>
+          </div>
+          <div class="contact-platforms">
+            <p class="contact-label">Platforms</p>
+            <ul class="platform-list" role="list">
+              <li>
+                <a
+                  class="platform-link"
+                  data-site="socials.nexusmods.url"
+                  data-site-attr="href"
+                  href="https://www.nexusmods.com/profile/qopp/mods"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="pill-glyph glyph-nexusmods" aria-hidden="true"></span>
+                  <span class="platform-name" data-site="socials.nexusmods.label">Nexus Mods</span>
+                  <span class="platform-role">Subnautica mods</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  class="platform-link"
+                  data-site="socials.itchio.url"
+                  data-site-attr="href"
+                  href="https://j1mmyy.itch.io/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="pill-glyph glyph-itchio" aria-hidden="true"></span>
+                  <span class="platform-name" data-site="socials.itchio.label">itch.io</span>
+                  <span class="platform-role">Refished</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  class="platform-link"
+                  data-site="socials.github.url"
+                  data-site-attr="href"
+                  href="https://github.com/jimmyy-67"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="pill-glyph glyph-github" aria-hidden="true"></span>
+                  <span class="platform-name" data-site="socials.github.label">GitHub</span>
+                  <span class="platform-role">Game and mod source</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  class="platform-link"
+                  data-site="socials.discord.url"
+                  data-site-attr="href"
+                  href="https://discord.gg/MBr2QaUfBg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="pill-glyph glyph-discord" aria-hidden="true"></span>
+                  <span class="platform-name" data-site="socials.discord.label"
+                    >Discord (600+)</span
+                  >
+                  <span class="platform-role">Community server</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <p
+        class="external-service-status"
+        id="external-service-status"
+        role="status"
+        aria-live="polite"
+        hidden
+      ></p>
+    </main>
+
+    <dialog id="lightbox" aria-labelledby="lightbox-title">
+      <button type="button" class="lightbox-close" aria-label="Close media preview">
+        <span aria-hidden="true">&times;</span>
+      </button>
+      <h2 class="sr-only" id="lightbox-title">Media preview</h2>
+      <div class="lightbox-media" aria-live="polite"></div>
+    </dialog>
+
+    <script src="manifest.js?v=48"></script>
+    <script type="module" src="js/main.js?v=8"></script>
+  </body>
+</html>
