@@ -191,11 +191,11 @@
       linkLabel: "Visit wiki",
       icon: "img/fandom.svg?v=2",
       thumbnail: "img/portfolio/Wiki.webp",
-      thumbnailFallback: "img/portfolio/Wiki.png",
+      thumbnailFallback: "img/portfolio/Wiki.jpg",
       thumbnailAlt:
-        "Refished Wiki banner: a white cartoon crab with big round eyes on a dark charcoal gradient, beside the word REFISHED in bold white letters with WIKI spaced out underneath.",
-      thumbAspect: "1280 / 720",
-      width: 1280,
+        "Refished Wiki banner: a white open book icon over glowing rainbow ribbons in a starry sky, above the words VISIT THE WIKI and Discover lore, guides, secrets & community knowledge.",
+      thumbAspect: "1920 / 1080",
+      width: 1920,
       status: "Live",
       tags: ["Fandom", "Community docs"]
     },
@@ -207,11 +207,11 @@
       linkLabel: "Join server",
       icon: "img/discord.svg?v=3",
       thumbnail: "img/portfolio/Discord.webp",
-      thumbnailFallback: "img/portfolio/Discord.png",
+      thumbnailFallback: "img/portfolio/Discord.jpg",
       thumbnailAlt:
-        "Refished Discord banner: the white Discord logo above the word REFISHED and the tagline Be any creature of the sea on a dark charcoal gradient, with the server invite link in a white pill below.",
-      thumbAspect: "1280 / 720",
-      width: 1280,
+        "Refished Discord banner: the white Discord logo over wavy rainbow stripes, above the words JOIN OUR DISCORD and Hang out, share ideas & connect with the community.",
+      thumbAspect: "1920 / 1080",
+      width: 1920,
       status: `${DISCORD_MEMBERS} members`,
       tags: ["Community", "Beta testing"]
     }
