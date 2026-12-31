@@ -48,7 +48,7 @@ jobs:
       changed: ${{ steps.stats.outputs.changed }}
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           # Historial completo: hace falta para poder rebasar sobre la punta
           # de la rama antes de publicar.
