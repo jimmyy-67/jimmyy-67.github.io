@@ -190,8 +190,8 @@
       url: WIKI_URL,
       linkLabel: "Visit wiki",
       icon: "img/fandom.svg?v=2",
-      thumbnail: "img/portfolio/Wiki.webp",
-      thumbnailFallback: "img/portfolio/Wiki.jpg",
+      thumbnail: "img/portfolio/WikiBanner.webp",
+      thumbnailFallback: "img/portfolio/WikiBanner.jpg",
       thumbnailAlt:
         "Refished Wiki banner: a white open book icon over glowing rainbow ribbons in a starry sky, above the words VISIT THE WIKI and Discover lore, guides, secrets & community knowledge.",
       thumbAspect: "1920 / 1080",
@@ -206,8 +206,8 @@
       url: DISCORD_INVITE,
       linkLabel: "Join server",
       icon: "img/discord.svg?v=3",
-      thumbnail: "img/portfolio/Discord.webp",
-      thumbnailFallback: "img/portfolio/Discord.jpg",
+      thumbnail: "img/portfolio/DiscordBanner.webp",
+      thumbnailFallback: "img/portfolio/DiscordBanner.jpg",
       thumbnailAlt:
         "Refished Discord banner: the white Discord logo over wavy rainbow stripes, above the words JOIN OUR DISCORD and Hang out, share ideas & connect with the community.",
       thumbAspect: "1920 / 1080",
@@ -242,10 +242,10 @@
       url: "https://www.nexusmods.com/subnautica/mods/2972",
       repo: "https://github.com/jimmyy-67/HoverFish-Hats",
       thumbnail: "img/mods/hoverfish-hats.webp",
-      thumbnailFallback: "img/mods/hoverfish-hats.png",
+      thumbnailFallback: "img/mods/hoverfish-hats.jpg",
       thumbnailAlt:
-        "HoverFish Hats banner: the mod title on a blue background above the six included hats in a row (top hat, mexican, cowboy, sleeping cap, miner helmet and santa).",
-      thumbAspect: "2000 / 650",
+        "HoverFish Hats banner: the mod title and the subtitle 6 customizable hats for the Hoverfish on a blue background above the six included hats in a row (top hat, mexican, cowboy, sleeping cap, miner helmet and santa).",
+      thumbAspect: "2000 / 1000",
       width: 2000,
       stats: {
         uniqueDownloads: 604,
@@ -262,8 +262,8 @@
       thumbnail: "img/mods/snhardcoreplus-v2.webp",
       thumbnailFallback: "img/mods/snhardcoreplus-v2.png",
       thumbnailAlt:
-        "SNHardcorePlus banner: the mod name in large white letters on a red background with the subtitle BepInEx port, fully configurable hardcore survival by qopp.",
-      thumbAspect: "2000 / 650",
+        "SNHardcorePlus banner: the mod name in large white letters on a red background with the subtitles BepInExPort and fully configurable, hardcore survival.",
+      thumbAspect: "2000 / 1000",
       width: 2000,
       stats: {
         uniqueDownloads: 110,
