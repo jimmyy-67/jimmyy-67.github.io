@@ -4,8 +4,8 @@
     "profile": "Nexus Mods GraphQL API v2 (beta) - https://api.nexusmods.com/v2/graphql"
   },
   "complete": true,
-  "syncedAt": "2027-01-01T13:46:51.651Z",
-  "generatedAt": "2027-01-01T13:46:51.651Z",
+  "syncedAt": "2027-01-02T12:24:30.054Z",
+  "generatedAt": "2027-01-02T12:24:30.054Z",
   "mods": {
     "2972": {
       "id": 2972,
@@ -13,10 +13,10 @@
       "name": "HoverFish Hat",
       "version": "1.0.3",
       "uniqueDownloads": 657,
-      "totalDownloads": 755,
+      "totalDownloads": 756,
       "endorsements": 0,
       "updatedAt": "2026-02-15T21:51:19.000Z",
-      "fetchedAt": "2027-01-01T13:46:51.403Z",
+      "fetchedAt": "2027-01-02T12:24:29.716Z",
       "url": "https://www.nexusmods.com/subnautica/mods/2972"
     },
     "2980": {
@@ -25,10 +25,10 @@
       "name": "SNHardcorePlus (BepInEx) (Nautilus) (qopp)",
       "version": "2.0",
       "uniqueDownloads": 138,
-      "totalDownloads": 155,
+      "totalDownloads": 157,
       "endorsements": 3,
       "updatedAt": "2026-09-26T02:48:34.000Z",
-      "fetchedAt": "2027-01-01T13:46:51.540Z",
+      "fetchedAt": "2027-01-02T12:24:29.883Z",
       "url": "https://www.nexusmods.com/subnautica/mods/2980"
     }
   },
@@ -45,6 +45,6 @@
     "recognizedAuthor": false,
     "joined": "2023-07-20T18:35:45.000Z",
     "lastActive": "2026-12-31T01:50:26.000Z",
-    "fetchedAt": "2027-01-01T13:46:51.651Z"
+    "fetchedAt": "2027-01-02T12:24:30.054Z"
   }
 }
